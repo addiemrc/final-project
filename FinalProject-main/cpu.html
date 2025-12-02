@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="cpu.css">
+  <title>FCFS Scheduling Algorithm</title>
+</head>
+
+<body>
+
+  <h1>First-Come, First-Served (FCFS) Scheduling</h1>
+
+  <table id="fcfsTable">
+    <tr>
+      <th>P</th>
+      <th>AT</th>
+      <th>BT</th>
+      <th>CT</th>
+      <th>TAT</th>
+      <th>WT</th>
+    </tr>
+  </table>
+
+  <button onclick="addProcessRow()">Add Process</button>
+  <button onclick="calculateFCFS()">Calculate FCFS</button>
+
+  <h2>Gantt Chart</h2>
+  <div id="ganttChart"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
